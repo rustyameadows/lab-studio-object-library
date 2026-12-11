@@ -1,6 +1,6 @@
 # Lab Studio Object Library
 
-Printable starter forms for Lab Studio. The library includes six chess pieces, a poker chip, three vessels, three basic solids, a faceted bud vase, a hexagonal catchall and a Pocket monster figurine. The monster is a 3MF assembly with eleven named, editable parts. All STL files use millimeters and stand in their intended print orientation.
+Printable starter forms for Lab Studio. The library includes six chess pieces, a poker chip, three vessels, three basic solids, a faceted bud vase, a hexagonal catchall and a Pocket monster figurine. The monster is a 3MF assembly with sixteen named, editable parts, including separate sleeves, cuffs, hands and hem. All STL files use millimeters and stand in their intended print orientation.
 
 In Lab Studio, open **Design → Reference forms**, choose **LAB starter library**, and click **Load library**. Use **Refresh** to pick up later changes.
 
